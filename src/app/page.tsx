@@ -41,11 +41,24 @@ export default function Home() {
     <section ref={portalRef} className="relative h-[235vh]">
       <div className="sticky top-0 h-screen overflow-hidden">
         <div className="absolute inset-0 bg-[#050505]" />
-        <motion.div className="absolute inset-0 will-change-transform" style={{ scale: reducedMotion ? 1 : imageScale, opacity: imageOpacity }}><Image src="/martina-gorozo-intro.jpg" alt="Martina Gorozo junto a una de sus obras" fill priority quality={90} sizes="100vw" className="object-cover object-[center_42%] grayscale contrast-110 brightness-[.72] md:object-[center_38%]" /></motion.div>
+        <motion.div className="absolute inset-0 will-change-transform" style={{ scale: reducedMotion ? 1 : imageScale, opacity: imageOpacity }}><Image src="/intro.png" alt="Geometría original de Martina Gorozo" fill priority quality={90} sizes="100vw" className="object-cover object-center" /></motion.div>
         <motion.div className="absolute inset-0 pointer-events-none" style={{ opacity: veilOpacity, background: 'radial-gradient(ellipse 54% 52% at center, transparent 0%, rgba(5,5,5,.62) 57%, #050505 100%)' }} />
         <motion.div className="pointer-events-none absolute inset-x-0 top-7 z-30 px-6 text-center md:top-10" style={{ y: introNameY, scale: introNameScale }}><span className="text-xl uppercase tracking-[.32em] text-white md:text-3xl" style={{ fontFamily: 'var(--font-heading), serif', textShadow: '0 2px 14px rgba(0,0,0,.95)' }}>Martina Gorozo</span></motion.div>
         <motion.div className="pointer-events-none absolute inset-x-0 bottom-9 z-10 flex flex-col items-center gap-2 text-[9px] uppercase tracking-[.46em] text-[#e5e5e5]/85"><motion.span className="bg-black/25 px-3 py-1 backdrop-blur-[2px]" animate={reducedMotion ? {} : { y: [0, 6, 0] }} transition={{ duration: 1.9, repeat: Infinity, ease: 'easeInOut' }}>Desliza</motion.span><span className="h-10 w-px bg-white/55" /></motion.div>
-        <motion.div className="absolute inset-0 z-20 flex flex-col items-center justify-center px-6 text-center" style={{ opacity: heroOpacity, y: heroY }}><span className="mb-7 text-[10px] uppercase tracking-[.38em] text-[#a51f2d]">Artista · Tatuadora · CDMX</span><p className="max-w-xl text-base leading-relaxed text-[#e5e5e5] md:text-xl">Artista multidisciplinaria y tatuadora en Ciudad de México. El ojo como portal. La geometría como lenguaje.</p><div className="my-8 h-px w-20 bg-white/70" /><div className="mt-2 flex flex-wrap justify-center gap-3"><Link className="btn-ritual" href="/reservations">Reservar sesión</Link><Link className="btn-ritual" href="/services">Conocer servicios</Link></div><Link href="/tattoos" className="mt-6 text-[10px] uppercase tracking-[.25em] text-white/60 transition hover:text-[#a51f2d]">Ver tatuajes <span aria-hidden="true">→</span></Link></motion.div>
+        <motion.div className="absolute inset-0 z-20 flex items-center justify-center px-6 pt-16" style={{ opacity: heroOpacity, y: heroY }}>
+          <div className="flex w-full max-w-3xl flex-col items-center gap-7 text-center md:flex-row md:items-center md:gap-12 md:text-left">
+            <div className="relative aspect-[3/4] w-28 flex-none border border-white/35 bg-black p-1 shadow-[0_18px_50px_rgba(0,0,0,.5)] md:w-44">
+              <Image src="/martina-gorozo-intro.jpg" alt="Martina Gorozo junto a una de sus obras" fill sizes="(min-width: 768px) 176px, 112px" className="object-cover object-[center_40%] grayscale contrast-110" />
+            </div>
+            <div className="flex flex-col items-center md:items-start">
+              <span className="mb-5 text-[10px] uppercase tracking-[.38em] text-[#a51f2d]">Sobre mí · Artista · Tatuadora · CDMX</span>
+              <p className="max-w-xl text-base leading-relaxed text-[#e5e5e5] md:text-xl">Artista multidisciplinaria y tatuadora en Ciudad de México. El ojo como portal. La geometría como lenguaje.</p>
+              <div className="my-7 h-px w-20 bg-white/70" />
+              <div className="flex flex-wrap justify-center gap-3 md:justify-start"><Link className="btn-ritual" href="/reservations">Reservar sesión</Link><Link className="btn-ritual" href="/services">Conocer servicios</Link></div>
+              <div className="mt-6 flex gap-6 text-[10px] uppercase tracking-[.25em] text-white/60"><Link href="/tattoos" className="transition hover:text-[#a51f2d]">Ver tatuajes <span aria-hidden="true">→</span></Link><Link href="/about" className="transition hover:text-[#a51f2d]">Conocer a Martina <span aria-hidden="true">→</span></Link></div>
+            </div>
+          </div>
+        </motion.div>
       </div>
     </section>
     <HorizontalScroll className="editorial-grid bg-[#050505]">
