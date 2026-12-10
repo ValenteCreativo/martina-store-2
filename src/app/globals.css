@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --background: #050505;   /* Deep Void Black */
+  --background: #000;      /* Solid black */
   --foreground: #e5e5e5;   /* Bone White */
   --accent: #9f1d25;       /* Red is reserved for interactive details */
   --muted: #a0a0a0;        /* Muted Gray — legible on dark */
@@ -42,12 +42,9 @@ html { scroll-behavior: smooth; }
   background-image: none;
 }
 
-/* The horizontal portfolio lives on a materially darker, pebbled leather plane. */
+/* The gallery shares the same solid-black ground as the rest of the site. */
 .carousel-leather-surface {
-  background-color: #030303;
-  background-image: url('/leather-grain-tile.png');
-  background-repeat: repeat;
-  background-size: 560px 560px;
+  background: #000;
 }
 
 .reveal-up { animation: reveal-up .8s cubic-bezier(.2,.65,.25,1) both; }

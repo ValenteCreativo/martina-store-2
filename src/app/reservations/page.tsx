@@ -111,13 +111,13 @@ export default function ReservationsPage() {
             <h1 className="text-4xl md:text-5xl font-light tracking-[0.2em] uppercase text-white mb-4">
               Reservas
             </h1>
-            <p className="text-[#c8bfba] text-sm tracking-widest uppercase">Tatuaje · Consulta</p>
+            <p className="text-[#c8bfba] text-sm tracking-widest uppercase">Tatuaje Ritual · Tarot evolutivo · Terapia cuántica · Armonización energética</p>
             <div className="w-px h-12 bg-white/30 mx-auto mt-8 opacity-50" />
           </div>
 
           {/* Intro text */}
           <p className="text-[#c8bfba] font-light leading-relaxed text-center mb-12 text-sm">
-            Completa el formulario y Martina te responderá en 2 a 3 días hábiles para confirmar disponibilidad y conversar sobre tu propuesta.
+            Cuéntame tu idea y te respondo en 2 a 3 días hábiles para confirmar disponibilidad y cotizar tu proyecto. Trabajo piezas medianas y grandes; no realizo tatuajes mini.
           </p>
 
           <form onSubmit={handleSubmit} className="space-y-8">
@@ -153,12 +153,12 @@ export default function ReservationsPage() {
                   </div>
                 </Field>
 
-                <Field label="Teléfono" id="phone">
+                <Field label="Teléfono / WhatsApp" id="phone">
                   <input
                     id="phone" type="tel" value={form.phone}
                     onChange={(e) => set('phone', e.target.value)}
                     className="ritual-input"
-                    placeholder="+54 ..."
+                    placeholder="Tu número de contacto"
                   />
                 </Field>
 
@@ -193,7 +193,7 @@ export default function ReservationsPage() {
 
                 {/* Session Type */}
                 <div>
-                  <label className="block text-[9px] uppercase tracking-widest text-[#9a9a9a] mb-3">Tipo de sesión *</label>
+                  <label className="block text-[9px] uppercase tracking-widest text-[#9a9a9a] mb-3">Servicio *</label>
                   <div className="flex gap-3">
                     {(['tattoo', 'consultation'] as SessionType[]).map((type) => (
                       <button
@@ -206,19 +206,19 @@ export default function ReservationsPage() {
                             : 'border-[#1a1a1a] text-[#606060] hover:border-[#2a2a2a]'
                         }`}
                       >
-                        {type === 'tattoo' ? 'Tatuaje' : 'Consulta'}
+                        {type === 'tattoo' ? 'Tatuaje Ritual' : 'Otros servicios'}
                       </button>
                     ))}
                   </div>
                 </div>
 
-                <Field label="Describe tu idea *" id="description">
+                <Field label={form.sessionType === 'tattoo' ? 'Intención de la sesión *' : '¿Por qué sientes que necesitas esta sesión? *'} id="description">
                   <textarea
                     id="description" required value={form.description}
                     onChange={(e) => set('description', e.target.value)}
                     rows={4}
                     className="ritual-input resize-none"
-                    placeholder="Cuéntale a Martina sobre tu idea, referencias, símbolos y sensaciones…"
+                    placeholder={form.sessionType === 'tattoo' ? 'Cuéntale a Martina sobre tu idea, referencias, símbolos y sensaciones…' : 'Cuéntale a Martina qué te está llamando a esta sesión…'}
                   />
                 </Field>
 
@@ -260,7 +260,7 @@ export default function ReservationsPage() {
 
                 {/* Reference Image */}
                 <div>
-                  <label className="block text-[9px] uppercase tracking-widest text-[#9a9a9a] mb-3">Imagen de referencia (opcional)</label>
+                  <label className="block text-[9px] uppercase tracking-widest text-[#9a9a9a] mb-3">Referencias en imagen (opcional)</label>
                   <div className="border border-[#1a1a1a] p-4">
                     {referencePreview ? (
                       <div className="text-center space-y-3">
