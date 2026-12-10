@@ -23,14 +23,14 @@ export default function AboutPage() {
         <h1 className="mt-5 text-4xl leading-tight text-white md:text-6xl">Martina Gorozo</h1>
         <p className="mt-6 text-base leading-relaxed text-[#c8bfba] md:text-xl">Artista multidisciplinaria · Tatuadora · Terapeuta holística</p>
       </header>
-      <div className="space-y-7 py-12 text-base leading-relaxed text-[#c8bfba] md:text-lg">
+      <div className="editorial-copy space-y-7 py-12 text-base text-[#c8bfba] md:text-lg">
         {paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
         <p className="pt-4 text-xl leading-relaxed text-white md:text-2xl">Mi intención es recordar una cualidad fundacional del arte: la de ser un puente hacia lo sagrado.</p>
         <p className="text-xl leading-relaxed text-white md:text-2xl">El arte es el portal, la geometría es el lenguaje y la brujería es la sensibilidad que los une.</p>
       </div>
       <section className="border-t border-white/10 py-12">
         <h2 className="text-2xl text-white">Formación</h2>
-        <ul className="mt-7 space-y-3 text-sm leading-relaxed text-[#c8bfba] md:text-base">{training.map((item) => <li key={item}>— {item}</li>)}</ul>
+        <ul className="editorial-copy mt-7 space-y-3 text-sm text-[#c8bfba] md:text-base">{training.map((item) => <li key={item}>— {item}</li>)}</ul>
       </section>
       <Link href="/reservations" className="btn-ritual">Reservar sesión</Link>
     </article>

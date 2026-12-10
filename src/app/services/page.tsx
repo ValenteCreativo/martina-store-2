@@ -36,23 +36,23 @@ export default function ServicesPage() {
         <p className="meta-label text-[#a51f2d]">Servicios</p>
         <h1 className="mt-5 text-4xl leading-tight md:text-6xl">Herramientas de reconexión con el Ser.</h1>
         <p className="mt-8 max-w-2xl text-base leading-relaxed text-[#c8bfba]">Tatuaje Ritual · Tarot evolutivo · Terapia cuántica · Armonización energética</p>
-        <p className="mt-5 max-w-2xl text-base leading-relaxed text-[#c8bfba]">En tatuaje trabajo piezas medianas y grandes, de media sesión a sesión completa. Mi lenguaje va de lo botánico, los insectos y los objetos a lo ornamental y la abstracción orgánica: símbolos que armonizan el cuerpo sin invadirlo. No realizo tatuajes mini.</p>
+        <p className="editorial-copy mt-5 max-w-2xl text-base text-[#c8bfba]">En tatuaje trabajo piezas medianas y grandes, de media sesión a sesión completa. Mi lenguaje va de lo botánico, los insectos y los objetos a lo ornamental y la abstracción orgánica: símbolos que armonizan el cuerpo sin invadirlo. No realizo tatuajes mini.</p>
       </header>
       <section className="mt-20 border-t border-white/10">
         {services.map((service, index) => <article key={service.title} className="grid gap-8 border-b border-white/10 py-12 md:grid-cols-[.3fr_.7fr] md:py-16">
           <span className="meta-label text-[#a51f2d]">0{index + 1}</span>
           <div>
             <h2 className="text-3xl text-white md:text-4xl">{service.title}</h2>
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-[#c8bfba]">{service.text}</p>
+            <p className="editorial-copy mt-5 max-w-2xl text-base text-[#c8bfba]">{service.text}</p>
             {service.title === 'Tatuaje Ritual' && <>
               <h3 className="mt-9 text-lg text-white">El proceso</h3>
-              <ol className="mt-5 space-y-4 text-sm leading-relaxed text-[#c8bfba]">{ritualSteps.map((step, stepIndex) => <li key={step}><span className="mr-3 text-[#a51f2d]">{stepIndex + 1}.</span>{step}</li>)}</ol>
+              <ol className="editorial-copy mt-5 space-y-4 text-sm text-[#c8bfba]">{ritualSteps.map((step, stepIndex) => <li key={step}><span className="mr-3 text-[#a51f2d]">{stepIndex + 1}.</span>{step}</li>)}</ol>
               <h3 className="mt-9 text-lg text-white">Opciones de diseño</h3>
-              <ul className="mt-5 space-y-3 text-sm leading-relaxed text-[#c8bfba]"><li>— Símbolos con intención colectiva: diseños creados con una intención específica, que ganan fuerza cuantas más personas los portan.</li><li>— Símbolo canalizado para ti: un diseño único e irrepetible, cargado con tu energía.</li><li>— Tu idea, mi estilo: tomo tus referencias y las reinterpreto en mi lenguaje; no copio diseños.</li></ul>
-              <p className="mt-5 text-sm leading-relaxed text-white/55">Los diseños personalizados se muestran el día de la sesión, y ese mismo día los ajustamos hasta que queden como los sientes. Cada sesión se cotiza de forma personalizada.</p>
-              <p className="mt-5 text-sm leading-relaxed text-white/55">Lo que no tatúo: diseños fuera de mi lenguaje visual, retoques de tatuajes que no hice yo, covers, costillas ni cuello.</p>
+              <ul className="editorial-copy mt-5 space-y-3 text-sm text-[#c8bfba]"><li>— Símbolos con intención colectiva: diseños creados con una intención específica, que ganan fuerza cuantas más personas los portan.</li><li>— Símbolo canalizado para ti: un diseño único e irrepetible, cargado con tu energía.</li><li>— Tu idea, mi estilo: tomo tus referencias y las reinterpreto en mi lenguaje; no copio diseños.</li></ul>
+              <p className="editorial-copy mt-5 text-sm text-white/55">Los diseños personalizados se muestran el día de la sesión, y ese mismo día los ajustamos hasta que queden como los sientes. Cada sesión se cotiza de forma personalizada.</p>
+              <p className="editorial-copy mt-5 text-sm text-white/55">Lo que no tatúo: diseños fuera de mi lenguaje visual, retoques de tatuajes que no hice yo, covers, costillas ni cuello.</p>
             </>}
-            {service.list && <ul className="mt-6 space-y-3 text-sm leading-relaxed text-[#c8bfba]">{service.list.map((item) => <li key={item}>— {item}</li>)}</ul>}
+            {service.list && <ul className="editorial-copy mt-6 space-y-3 text-sm text-[#c8bfba]">{service.list.map((item) => <li key={item}>— {item}</li>)}</ul>}
             {service.note && <p className="mt-6 text-[10px] uppercase tracking-[.2em] text-white/55">{service.note}</p>}
             <Link href="/reservations" className="btn-ritual mt-8">Reservar sesión</Link>
           </div>

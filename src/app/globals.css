@@ -100,6 +100,26 @@ body {
   position: relative;
 }
 
+/* Long-form copy uses one consistent, quiet editorial voice. UI labels and
+   controls remain deliberately un-justified so they stay easy to scan. */
+.editorial-copy {
+  font-family: var(--font-body), sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.012em;
+  line-height: 1.8;
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 640px) {
+  .editorial-copy {
+    hyphens: manual;
+    line-height: 1.72;
+  }
+}
+
 /* Structural details use red only as a line, never as a background gradient. */
 .red-thread {
   position: absolute;
